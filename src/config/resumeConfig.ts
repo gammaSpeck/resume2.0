@@ -1,192 +1,160 @@
 // Resume Configuration
 // Edit this file to customize your resume
-// Icons can be found at https://pictogrammers.com/library/mdi/
 
-// Basic Information
 export const personalInfo = {
   firstName: "Madhusoodhanan",
   lastName: "KM",
-  title: "Principal Engineer",
-  avatar: "md.jpeg", // Place this file in src/assets
+  title: "Principal Engineer | Agentic AI, Platform and Full-Stack",
+  avatar: "md.jpeg", // Place this file in src/assets. Shown on the website only, never in the PDF
   summary:
-    "Principal Engineer with 7+ years architecting scalable platforms that are AI-native, agentic systems, RAG pipelines on distributed, cloud-native infrastructure. Drives AI-first engineering culture who automates the SDLC end-to-end, and leads high-performance teams.",
+    "Hands-on Principal Engineer with 7+ years building production software, now focused on LLM agents and the platforms they run on. Builds agents with evals and guardrails, and designed the release process used by every service repo at Louisa AI. Works across TypeScript, Python, AWS and Kubernetes, leads small teams and has run customer-facing demos.",
   pdfFilename: "madhu-km-resume.pdf" // This will be used for both download and generation
 };
 
-// Contact Information
-export const contactInfo = [
-  { icon: "mdi-phone", title: "+91-9738575801", link: "tel:+919738575801" },
+export const contactInfo: { title: string; link?: string }[] = [
+  { title: "tech@madhukm.com", link: "mailto:tech@madhukm.com" },
+  { title: "+91-9738575801", link: "tel:+919738575801" },
   {
-    icon: "mdi-github",
-    title: "gammaSpeck",
-    link: "https://github.com/gammaSpeck"
-  },
-  {
-    icon: "mdi-linkedin",
-    title: "madhusoodhanan-km",
+    title: "linkedin.com/in/madhusoodhanan-km",
     link: "https://www.linkedin.com/in/madhusoodhanan-km"
   },
-  {
-    icon: "mdi-email",
-    title: "tech@madhukm.com",
-    link: "mailto:tech@madhukm.com"
-  },
-  { icon: "mdi-home", title: "Bengaluru, Karnataka, India" }
+  { title: "github.com/gammaSpeck", link: "https://github.com/gammaSpeck" },
+  { title: "Bengaluru, India" }
 ];
 
-// Experience
-export const experience = {
-  sections: [
-    {
-      company: "Louisa AI",
-      positions: [
-        {
-          id: 1,
-          title: "Principal Engineer",
-          timeline: "Mar 2025 - Present",
-          desc: "Run lean teams shipping AI at scale. Architected Space-Time Overlaps scoring 1.4B+ relationship records, and a Graph Service over millions of email relationships with separated Worker/API layers for independent horizontal scaling. Shipped AI agents with multi-tool-call orchestration and MCP servers exposing external connectors. Set perf testing standards and deployed organization-wide automated release management using Release Please"
-        }
-      ]
-    },
-    {
-      company: "Ollion",
-      positions: [
-        {
-          id: 1,
-          title: "Lead Product Developer",
-          timeline: "Apr 2023 - Mar 2025",
-          desc: "Core team of DataPipes, a cloud-native Data Management Platform. Led developers, owned microservice code and infra, drove Vue2 to Vue3 migration, managed pre-sales at international tech events."
-        },
-        {
-          id: 2,
-          title: "Senior Developer",
-          timeline: "Apr 2022 - Apr 2023",
-          desc: "Owned critical components, spearheaded Webpack to Vite migration, partnered with UX on front-end performance."
-        },
-        {
-          id: 3,
-          title: "Developer",
-          timeline: "May 2021 - Apr 2022",
-          desc: "Led Javascript to Typescript migrations, optimized containerization, built web pages and REST APIs."
-        }
-      ]
-    },
-    {
-      company: "Cardinal Health",
-      positions: [
-        {
-          title: "Associate Software Engineer",
-          timeline: "Jun 2019 - May 2021",
-          desc: "Deployed NodeJS/React systems on k8s, launched the Admin Console MVP, served as technical interviewer for campus recruitment drives. Automated on-call systems to reduce resolution times from > 30 mins to <1 min."
-        },
-        {
-          title: "Software Engineering Intern",
-          timeline: "Jan 2019 - Jun 2019",
-          desc: "Built Serverless Framework microservices and a shared library of reusable modules."
-        }
-      ]
-    }
-  ]
-};
-
-// Languages
-export const languages = [
+export const experience: {
+  company: string;
+  title: string;
+  timeline: string;
+  note?: string;
+  bullets: string[];
+}[] = [
   {
-    name: "English",
-    proficiency: "Advanced"
+    company: "Louisa AI",
+    title: "Principal Engineer",
+    timeline: "Mar 2025 - Present",
+    note: "B2B relationship-intelligence platform. Technical lead for 3 developers and 4 interns, fully remote.",
+    bullets: [
+      "Built Lobo, a Slack-based LLM agent (TypeScript, Mastra, Vertex AI) that runs releases across GitHub Actions and Airflow, replacing manual triggers and monitoring. It has run 6+ full releases and 12+ hotfixes; people approve each start.",
+      "Wrote Lobo's evals (47 scenarios, 11 custom scorers, a separate LLM judge). When ~250 red-team runs showed that prompts alone failed, moved guardrails into code; six attack types then fell to zero successes in small retests.",
+      "Designed the release process every service repo now shares (automatic versioning, reusable GitHub Actions workflows), with one DevOps engineer. Releases went from about weekly to same-day, and new environments from 1 week to 1 day.",
+      "Designed a relationship-scoring system (embeddings, Databricks, PostgreSQL) and took it to production with a 3-person team in about a year. It generated 1.4B+ scores; limiting it to the pairs users needed cut estimated run cost by 97%+.",
+      "Shipped an AI agent that finds warm introductions into target companies, plus MCP servers for Gmail and Google Drive.",
+      "Created a coding agent that turns a scoped bug ticket into a review-ready pull request in about 20 minutes, unattended.",
+      "Decoupled AI inference from Databricks with adapters that let batch jobs switch between AWS Bedrock and Vertex AI.",
+      "Mentored an engineer from intern to owning their own pod, and made the team's intern-to-full-time hiring decisions."
+    ]
   },
   {
-    name: "Hindi",
-    proficiency: "Proficient"
+    company: "Ollion",
+    title: "Lead Product Developer",
+    timeline: "Apr 2023 - Mar 2025",
+    bullets: [
+      "Led the year-long Vue 2 to Vue 3 migration of DataPipes, a cloud data platform, and trained and managed new hires.",
+      "Ran the technical demos at a Snowflake partner event in Manila, generating pilot interest from a bank."
+    ]
   },
   {
-    name: "Tamil",
-    proficiency: "Intermediate"
+    company: "Ollion",
+    title: "Senior Developer",
+    timeline: "Apr 2022 - Apr 2023",
+    bullets: [
+      "Owned the DataPipes front end and cut hot-reload time from ~10 seconds to ~100 ms by moving from Webpack to Vite.",
+      "Wrote the Python/FastAPI code that ran new connectors on Airflow, for a platform with 80+ data connectors."
+    ]
   },
   {
-    name: "Malayalam",
-    proficiency: "Intermediate"
+    company: "Ollion",
+    title: "Developer",
+    timeline: "May 2021 - Apr 2022",
+    bullets: [
+      "Built shared front-end components and REST APIs, and moved JavaScript code to TypeScript."
+    ]
+  },
+  {
+    company: "Cardinal Health",
+    title: "Associate Software Engineer",
+    timeline: "Jun 2019 - May 2021",
+    bullets: [
+      "Created the on-call team's CLI for restarting unhealthy AWS servers, cutting fixes from 30+ minutes to under 1 minute.",
+      "Launched the Admin Console MVP and built Node.js and React services on Kubernetes under HIPAA data controls."
+    ]
+  },
+  {
+    company: "Cardinal Health",
+    title: "Software Engineering Intern",
+    timeline: "Jan 2019 - Jun 2019",
+    bullets: ["Developed Serverless Framework microservices and a shared library of reusable modules."]
   }
 ];
 
-// Skills
-export const skills = {
-  codingLanguages: [
-    { title: "Typescript", icon: "mdi-language-typescript" },
-    { title: "Javascript", icon: "mdi-language-javascript" },
-    { title: "Python", icon: "mdi-language-python" },
-    { title: "Shellscript", icon: "mdi-powershell" }
-  ],
-  frontend: ["Vue", "React", "Vite", "SSR", "Playwright", "PWA"],
-  backend: [
-    "NodeJS",
-    "Bun",
-    "Hono",
-    "ORPC",
-    "Express",
-    "NestJS",
-    "WebSockets",
-    "Postgres",
-    "Neo4j",
-    "NATS",
-    "Redis",
-    "Airflow",
-    "Pyspark"
-  ],
-  devops: ["AWS", "GCP", "CICD", "Docker", "k8s", "HELM", "Terraform", "GitHub Actions"],
-  ai: ["RAG", "pgvector", "Embeddings", "Evals", "Agentic AI", "MCP", "Mastra AI", "AI Workflows"]
-};
-
-// Projects
-export const projects = [
+export const projects: {
+  name: string;
+  description: string;
+  links: { title: string; link: string }[];
+}[] = [
   {
-    name: "3rdAI",
+    name: "3rdAI, founding engineer (freelance)",
     description:
-      "Semantic lyric based AI search & research platform for song discovery and cross language playlist generation over millions of songs, 129-language corpus."
+      "Sole engineer on a semantic lyric search and playlist platform: ~337K songs in 129 languages, PostgreSQL with pgvector, RAG agents, a Python data pipeline and AWS infrastructure in Terraform. Live, with private access.",
+    links: []
   },
   {
     name: "AI Influencer Marketing Platform",
     description:
-      "End-to-end influencer marketing automation platform with AI-powered creator discovery, automated outreach & negotiation, contract management with e-signatures, milestone-based payment processing, real-time performance analytics, and comprehensive campaign lifecycle management.",
+      "Co-built by a team of four in 21 days: creator search, voice negotiation, contracts. Top 10 of 3,497 in the 100x Buildathon.",
     links: [
-      { icon: "mdi-youtube", url: "https://www.loom.com/share/7f73e5f25cf44b809f45a316c49a24f0" },
       {
-        icon: "mdi-post-outline",
-        url: "https://medium.com/@hjqwjc/how-to-launch-an-ai-product-in-21-days-371c71b2f794"
+        title: "Demo video",
+        link: "https://www.loom.com/share/7f73e5f25cf44b809f45a316c49a24f0"
       },
-      { icon: "mdi-web", url: "https://influencer-flow-ai.netlify.app" }
+      {
+        title: "Article",
+        link: "https://medium.com/@hjqwjc/how-to-launch-an-ai-product-in-21-days-371c71b2f794"
+      }
     ]
   },
   {
-    name: "Expense Tracker PWA",
+    name: "ExTrack, open-source expense tracker",
     description:
-      "Privacy-first, open-source PWA for tracking and analyzing personal expenses. No accounts, no backend; all data stays on device. E2EE encrypted.",
+      "Offline-first React and TypeScript app with no accounts or backend, and client-side encrypted backups.",
     links: [
-      { icon: "mdi-github", url: "https://github.com/gammaSpeck/expense-tracker" },
-      { icon: "mdi-web", url: "https://extrack.madhukm.com" },
+      { title: "extrack.madhukm.com", link: "https://extrack.madhukm.com" },
       {
-        icon: "mdi-post-outline",
-        url: "https://forum.fossunited.org/t/introducing-extrack-simple-private-expense-tracking/7576"
+        title: "github.com/gammaSpeck/expense-tracker",
+        link: "https://github.com/gammaSpeck/expense-tracker"
       }
     ]
   }
 ];
 
-// Education
-export const education = [
+export const skills = [
   {
-    degree: "Bachelors in CSE",
-    grade: "CGPA 7.3/10",
-    school: "CMRIT",
-    from: "2015",
-    to: "2019"
+    name: "AI and agents",
+    items:
+      "LLMs, AI agents, RAG, MCP, evals, LLM-as-judge, guardrails, human-in-the-loop, LLM tracing, embeddings, pgvector, Mastra, Pydantic AI, Vercel AI SDK, AWS Bedrock, Vertex AI"
+  },
+  {
+    name: "Languages and frontend",
+    items: "TypeScript, JavaScript, Python, Shell, React, Vue, Next.js, Vite, Playwright, PWA"
+  },
+  {
+    name: "Backend and data",
+    items:
+      "Node.js, Bun, Hono, NestJS, FastAPI, PostgreSQL, Redis, Neo4j, Airflow, Spark, Databricks"
+  },
+  {
+    name: "Cloud and DevOps",
+    items: "AWS, GCP, Kubernetes, Docker, Helm, Terraform, GitHub Actions, CI/CD, Grafana k6"
   }
 ];
 
-// Theme settings
+export const education = [
+  { degree: "B.E. Computer Science & Engineering", school: "CMRIT", timeline: "2015 - 2019" }
+];
+
 export const themeSettings = {
-  primaryColor: "#1867C0", // Default Vuetify primary color
+  primaryColor: "#1867C0",
   backgroundColor: "#fff",
-  textColor: "#000",
-  accentColor: "#1867C0"
+  textColor: "#000"
 };

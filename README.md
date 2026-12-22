@@ -53,7 +53,7 @@ All resume content is stored in a single configuration file at `src/config/resum
 - Personal information (name, title, summary)
 - Contact links
 - Experience history
-- Languages
+- Projects
 - Skills (organized by category)
 - Education history
 - Theme settings

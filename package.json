@@ -6,7 +6,7 @@
     "dev": "vite -- --host",
     "build": "vue-tsc --noEmit && vite build",
     "preview": "vite preview",
-    "pdf-gen": "VITE_PDF_GEN=true node ./scripts/generate-pdf.js",
+    "pdf-gen": "node ./scripts/generate-pdf.js",
     "format": "prettier --write \"src/**/*.{ts,mts,js,jsx,json,css,md}\""
   },
   "dependencies": {
@@ -23,7 +23,6 @@
     "puppeteer": "^22.11.0",
     "sass": "^1.71.1",
     "typescript": "^5.4.2",
-    "unplugin-fonts": "^1.1.1",
     "unplugin-vue-components": "^0.26.0",
     "vite": "^5.1.5",
     "vite-plugin-vue-devtools": "^7.7.2",
