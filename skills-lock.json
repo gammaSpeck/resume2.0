@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "resume-bullet-writer": {
+      "commit": "38f48f0d5b37fa8cf78bf7f042fad9fec4c2470a",
+      "computedHash": "9647cd583973f66d15c408445441782b719b15558b20070137d1d370c8cc3236",
+      "skillPath": "skills/resume-bullet-writer/SKILL.md",
+      "source": "reactive-resume/skills",
+      "sourceType": "github"
+    },
+    "resume-content-guide": {
+      "commit": "38f48f0d5b37fa8cf78bf7f042fad9fec4c2470a",
+      "computedHash": "93d02cf515f98475ca8dbb5999550f9bb1206e5c4e87be6118d639681c62c9d4",
+      "skillPath": "skills/resume-content-guide/SKILL.md",
+      "source": "reactive-resume/skills",
+      "sourceType": "github"
+    },
+    "software-engineer-resume": {
+      "commit": "38f48f0d5b37fa8cf78bf7f042fad9fec4c2470a",
+      "computedHash": "df6cdba3e3e182394719b17fd7af807176994eecad3fc1f1ee7cdb016354f892",
+      "skillPath": "skills/software-engineer-resume/SKILL.md",
+      "source": "reactive-resume/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
